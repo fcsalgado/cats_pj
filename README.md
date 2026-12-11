@@ -11,11 +11,15 @@ _For affiliation details check the main manuscript_
 Invasive species provide the opportunity to test hypotheses about rapid evolutionary adaptation to new environments. Domestic cats were first introduced to Australia in the late eighteenth century and quickly spread to cover the continent, in the process occupying habitats as disparate as deserts, tropical rainforests and snowy temperate mountains. Here we test the hypothesis that natural selection has shaped coat color frequencies in these different environments. We implemented four methodological approaches detailed here: 
 
 ## Environmental predictors of color frequencies
+We tested whether environmental variables – canopy cover, low vegetation cover and solar radiation – predict color frequencies using two approaches:
+-Multiple matrix regressions (MMR), code available [here]()
+-Dirichlet–multinomial models, code available [here]()
 
 ## Evaluating camouflage of cat coat colors
 
 ## Evaluating thermal costs of cat coat colors
 
-## Deficit of tortoiseshell/calico and link to thermal advantages of being ginger  
+## Deficit of tortoiseshell/calico and link to thermal advantages of being ginger
+Orange coloration in cats is X-linked: males require one copy of the orange allele to be ginger, whereas females generally require two. Heterozygous females develop tortoiseshell/calico pelage patterns through random X-chromosome inactivation. This inheritance pattern allowed us to estimate orange allele frequencies, and corresponding expected phenotype frequencies, from observed phenotypic frequencies under an assumed Hardy-Weinberg (HW) model and a 1:1 sex ratio. We tested whether our data conformed to HW model expectations or whether there was an overabundance of ginger or tortoiseshell/calico cats. Code is available [here]().
 
 
