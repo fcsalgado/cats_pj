@@ -8,6 +8,14 @@ Fabian C. Salgado-Roa<sup>1,2,\*</sup>, Natalie J. Briscoe<sup>3,\*</sup>, Hugh 
 
 _For affiliation details check the main manuscript_
 
+Invasive species provide the opportunity to test hypotheses about rapid evolutionary adaptation to new environments. Domestic cats were first introduced to Australia in the late eighteenth century and quickly spread to cover the continent, in the process occupying habitats as disparate as deserts, tropical rainforests and snowy temperate mountains. Here we test the hypothesis that natural selection has shaped coat color frequencies in these different environments. We implemented four methodological approaches detailed here: 
 
----
+## Environmental predictors of color frequencies
+
+## Evaluating camouflage of cat coat colors
+
+## Evaluating thermal costs of cat coat colors
+
+## Deficit of tortoiseshell/calico and link to thermal advantages of being ginger  
+
 
