@@ -16,6 +16,7 @@ We tested whether environmental variables – canopy cover, low vegetation cover
 -Dirichlet–multinomial models, code available [here]()
 
 ## Evaluating camouflage of cat coat colors
+we analyzed multispectral images of black, ginger and tabby taxidermied cats taken in habitats that differed in canopy cover: closed forest, open eucalyptus woodlands with moderate canopy cover, and open habitats. We modelled the appearance of the cats to predators and prey that may use color vision to detect cats: wedge-tailed eagle (_Aquila audax_) to represent birds of prey, the domestic dog (_Canis familiaris_). Code to replicate our results is available [here]().
 
 ## Evaluating thermal costs of cat coat colors
 
