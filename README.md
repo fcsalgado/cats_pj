@@ -20,6 +20,8 @@ we analyzed multispectral images of black, ginger and tabby taxidermied cats tak
 
 ## Evaluating thermal costs of cat coat colors
 
+We explored the thermoregulatory implications of differences in coat color, we used biophysical modelling. We estimate hourly body temperatures and energy and water requirements when solar reflectivity of fur was set to the measured mean dorsal values for each coat color. Code to replicate these analyses is available [here]().
+
 ## Deficit of tortoiseshell/calico and link to thermal advantages of being ginger
 Orange coloration in cats is X-linked: males require one copy of the orange allele to be ginger, whereas females generally require two. Heterozygous females develop tortoiseshell/calico pelage patterns through random X-chromosome inactivation. This inheritance pattern allowed us to estimate orange allele frequencies, and corresponding expected phenotype frequencies, from observed phenotypic frequencies under an assumed Hardy-Weinberg (HW) model and a 1:1 sex ratio. We tested whether our data conformed to HW model expectations or whether there was an overabundance of ginger or tortoiseshell/calico cats. Code is available [here]().
 
