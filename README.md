@@ -10,6 +10,8 @@ _For affiliation details check the main manuscript_
 
 Invasive species provide the opportunity to test hypotheses about rapid evolutionary adaptation to new environments. Domestic cats were first introduced to Australia in the late eighteenth century and quickly spread to cover the continent, in the process occupying habitats as disparate as deserts, tropical rainforests and snowy temperate mountains. Here we test the hypothesis that natural selection has shaped coat color frequencies in these different environments. We implemented four methodological approaches detailed here: 
 
+![](https://raw.githubusercontent.com/fcsalgado/cats_pj/main/images/image_github.png)
+
 ## Environmental predictors of color frequencies
 We tested whether environmental variables – canopy cover, low vegetation cover and solar radiation – predict color frequencies using two types of analyses:
 
