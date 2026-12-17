@@ -12,8 +12,9 @@ Invasive species provide the opportunity to test hypotheses about rapid evolutio
 
 ## Environmental predictors of color frequencies
 We tested whether environmental variables – canopy cover, low vegetation cover and solar radiation – predict color frequencies using two types of analyses:
--Multiple matrix regressions (MMR), code available [here](https://fcsalgado.github.io/cats_pj/htmls/models_newlayer_0s.html)
--Dirichlet–multinomial models, code available [here]()
+
+* Multiple matrix regressions (MMR), code available [here](https://fcsalgado.github.io/cats_pj/htmls/models_newlayer_0s.html)
+* Dirichlet–multinomial models, code available [here]()
 
 We also explored the effect of distance to the nearest town on the frequency or rare color variants (code available [here](https://fcsalgado.github.io/cats_pj/htmls/distance_to_town.html)) and whether soil coloration is associated with changes in frequency of the main coat colors (code available [here](https://fcsalgado.github.io/cats_pj/htmls/soil_color_zeros.html)).
 
