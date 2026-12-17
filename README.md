@@ -11,9 +11,12 @@ _For affiliation details check the main manuscript_
 Invasive species provide the opportunity to test hypotheses about rapid evolutionary adaptation to new environments. Domestic cats were first introduced to Australia in the late eighteenth century and quickly spread to cover the continent, in the process occupying habitats as disparate as deserts, tropical rainforests and snowy temperate mountains. Here we test the hypothesis that natural selection has shaped coat color frequencies in these different environments. We implemented four methodological approaches detailed here: 
 
 ## Environmental predictors of color frequencies
-We tested whether environmental variables – canopy cover, low vegetation cover and solar radiation – predict color frequencies using two approaches:
+We tested whether environmental variables – canopy cover, low vegetation cover and solar radiation – predict color frequencies using two types of analyses:
 -Multiple matrix regressions (MMR), code available [here](https://fcsalgado.github.io/cats_pj/htmls/models_newlayer_0s.html)
 -Dirichlet–multinomial models, code available [here]()
+
+We also explored the effect of distance to the nearest town on the frequency or rare color variants, code available [here](https://fcsalgado.github.io/cats_pj/htmls/distance_to_town.html)
+
 * code for data preparation is available [here](https://fcsalgado.github.io/cats_pj/htmls/extract_climatic_variables.html)
 
 ## Evaluating camouflage of cat coat colors
@@ -24,6 +27,6 @@ we analyzed multispectral images of black, ginger and tabby taxidermied cats tak
 We explored the thermoregulatory implications of differences in coat color, we used biophysical modelling. We estimate hourly body temperatures and energy and water requirements when solar reflectivity of fur was set to the measured mean dorsal values for each coat color. Code to replicate these analyses is available [here]().
 
 ## Deficit of tortoiseshell/calico and link to thermal advantages of being ginger
-Orange coloration in cats is X-linked: males require one copy of the orange allele to be ginger, whereas females generally require two. Heterozygous females develop tortoiseshell/calico pelage patterns through random X-chromosome inactivation. This inheritance pattern allowed us to estimate orange allele frequencies, and corresponding expected phenotype frequencies, from observed phenotypic frequencies under an assumed Hardy-Weinberg (HW) model and a 1:1 sex ratio. We tested whether our data conformed to HW model expectations or whether there was an overabundance of ginger or tortoiseshell/calico cats. Code is available [here]().
+Orange coloration in cats is X-linked: males require one copy of the orange allele to be ginger, whereas females generally require two. Heterozygous females develop tortoiseshell/calico pelage patterns through random X-chromosome inactivation. This inheritance pattern allowed us to estimate orange allele frequencies, and corresponding expected phenotype frequencies, from observed phenotypic frequencies under an assumed Hardy-Weinberg (HW) model and a 1:1 sex ratio. We tested whether our data conformed to HW model expectations or whether there was an overabundance of ginger or tortoiseshell/calico cats. Code is available [here](https://fcsalgado.github.io/cats_pj/htmls/distance_to_town.html).
 
 
