@@ -15,7 +15,7 @@ We tested whether environmental variables – canopy cover, low vegetation cover
 -Multiple matrix regressions (MMR), code available [here](https://fcsalgado.github.io/cats_pj/htmls/models_newlayer_0s.html)
 -Dirichlet–multinomial models, code available [here]()
 
-We also explored the effect of distance to the nearest town on the frequency or rare color variants, code available [here](https://fcsalgado.github.io/cats_pj/htmls/distance_to_town.html)
+We also explored the effect of distance to the nearest town on the frequency or rare color variants (code available [here](https://fcsalgado.github.io/cats_pj/htmls/distance_to_town.html)) and whether soil coloration is associated with changes in frequency of the main coat colors [here](https://fcsalgado.github.io/cats_pj/htmls/soil_color_zeros.html).
 
 * code for data preparation is available [here](https://fcsalgado.github.io/cats_pj/htmls/extract_climatic_variables.html)
 
